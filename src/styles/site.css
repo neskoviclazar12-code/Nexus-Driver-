@@ -134,7 +134,7 @@ body.menu .mnav{transform:none;visibility:visible}
 
 /* ---------- Pay section ---------- */
 .sec{padding:89px 0 var(--sec)}
-.secnum{display:grid;grid-template-columns:120px 1fr}
+.secnum{display:block}
 .secnum .n{width:72px;border-top:3px solid var(--sky);padding-top:14px;font:400 20px/1 var(--f-mono);letter-spacing:.08em;color:var(--sky)}
 .h2{font-size:var(--fs-h2);line-height:var(--lh-h2)}
 .h2 .it{display:block;font-size:1.04em;font-weight:600}
