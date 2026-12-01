@@ -1,50 +1,26 @@
 ---
 import Base from "../layouts/Base.astro";
-import { SITE } from "../config";
-const crumbs = { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [
-  { "@type": "ListItem", position: 1, name: "Home", item: SITE.url + "/" },
-  { "@type": "ListItem", position: 2, name: "About", item: SITE.url + "/about/" } ] };
-const aboutPage = { "@context": "https://schema.org", "@type": "AboutPage", name: "About Nexus Driver Solutions", url: SITE.url + "/about/" };
 ---
-<Base title="About Nexus Driver Solutions | CDL Driver Recruiting" description="Nexus Driver Solutions is a CDL-A driver recruiting agency. We match Class A drivers with trucking carriers, and carriers pay only when a driver starts." schema={[aboutPage, crumbs]}>
-  <section class="band">
+<Base title="About Nexus Driver Solutions | CDL-A Seats Coast to Coast" description="Nexus Driver Solutions keeps freight moving with CDL-A seats open from coast to coast: company, 1099 and lease purchase on OTR, regional and dedicated lanes." cur="about">
+<section class="page about" id="p-about">
+  <div class="about-hero"><div class="bg"></div>
     <div class="wrap">
-      <p class="mono-label">About</p>
-      <h1 class="display">About Nexus Driver Solutions</h1>
-      <p>We sit between the application and the first load. Drivers get honest numbers before they commit. Carriers get drivers who fit how they actually run.</p>
+      <div class="eyebrow">About Nexus Driver Solutions</div>
+      <h1>CDL-A seats open <span class="it">from coast to coast<span class="dot">.</span></span></h1>
+      <p class="big">Nexus Driver Solutions keeps freight moving across the country, with CDL-A seats open right now from coast to coast. We run on one idea: drivers do the hard part, so drivers should earn well, get straight answers and be treated with respect.</p>
     </div>
-  </section>
-
-  <section class="section">
-    <div class="wrap prose">
-      <h2>Who we are</h2>
-      <p>{SITE.legalName} is a CDL-A driver recruiting agency. We recruit Class A drivers for trucking carriers across the United States and help drivers find the right seat: company driver, 1099, team, lease to rent and lease purchase, in dry van, reefer and open deck.</p>
-
-      <h2>What we do for carriers</h2>
-      <p>Carriers tell us their lanes, equipment, pay and hiring standards. We find CDL-A drivers who match, screen them against those rules, and send only the drivers worth a call. The carrier approves every driver. There is no retainer and no ad budget: our fee starts when the driver starts. <a href="/carriers/">How our CDL driver recruiting works →</a></p>
-
-      <h2>What we do for drivers</h2>
-      <p>Every job on our board lists pay, home time, truck and requirements before you apply. A recruiter who knows the carrier calls you back, answers the questions that matter and walks you through orientation. <a href="/cdl-jobs/">Browse current CDL-A jobs →</a></p>
-
-      <h2>How we work</h2>
-      <ul>
-        <li><strong>Numbers up front.</strong> Average pay is shown as an average, never as a promise.</li>
-        <li><strong>Carrier rules first.</strong> We only submit drivers who meet the carrier's requirements.</li>
-        <li><strong>Confidential by default.</strong> Carrier names stay private on our site until a recruiter talks with you.</li>
-      </ul>
-
-      <h2>Contact</h2>
-      <p>{SITE.legalName}<br />{SITE.address.street}, {SITE.address.city}, {SITE.address.region} {SITE.address.zip}<br /><a href={`mailto:${SITE.email}`}>{SITE.email}</a> · <a href={SITE.phoneHref}>{SITE.phone}</a></p>
-      <p class="ctas"><a class="btn btn--blue" href={SITE.hireUrl}>Hire Drivers</a> <a class="btn btn--line" href="/apply/">Apply as a driver</a></p>
+  </div>
+  <div class="about-body"><div class="bg"></div>
+    <div class="wrap">
+      <p class="big">From 1099 company seats to Lease Purchase paths toward ownership, we put every driver on the lane that fits their life and their goals — OTR, regional and dedicated, with steady freight and home time you know before you start. New CDL-A drivers and second-chance drivers are welcome.</p>
+      <p class="big">Our lanes run through major freight hubs nationwide, on equipment held to our network’s standards. One call gets you real numbers: average weekly pay, home time and the truck you’ll drive.</p>
+      <div class="ticks">
+        <div><svg width="58" height="58"><use href="#tick"/></svg>Now hiring CDL-A drivers nationwide</div>
+        <div><svg width="58" height="58"><use href="#tick"/></svg>Company and Lease Purchase seats</div>
+        <div><svg width="58" height="58"><use href="#tick"/></svg>OTR, regional and dedicated lanes</div>
+        <div><svg width="58" height="58"><use href="#tick"/></svg>No application fees, fast start</div>
+      </div>
     </div>
-  </section>
+  </div>
+</section>
 </Base>
-<style>
-  .prose { max-width: 46rem; }
-  .prose h2 { font: 600 1.625rem/1.2 var(--font-display); letter-spacing: -0.02em; margin: 40px 0 10px; }
-  .prose h2:first-child { margin-top: 0; }
-  .prose p, .prose li { color: var(--ink-2); }
-  .prose ul { padding-left: 20px; display: grid; gap: 8px; }
-  .prose strong { color: var(--ink); }
-  .ctas { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
-</style>
