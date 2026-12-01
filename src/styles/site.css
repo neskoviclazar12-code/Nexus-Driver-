@@ -127,7 +127,7 @@ body.menu .mnav{transform:none;visibility:visible}
 .band .cell{min-height:147px;padding:0 8px;text-align:center;display:flex;flex-direction:column;justify-content:center;gap:16px}
 .band .cell+.cell{border-left:1px solid var(--line-ink)}
 .band .big{font:700 76px/1 var(--f-head);letter-spacing:-.045em;white-space:nowrap}
-.band .small{font:600 14px/1.75 var(--f-body);letter-spacing:.3em;text-transform:uppercase}
+.band .small{font:500 10px/1.9 var(--f-mono);letter-spacing:.2em;text-transform:uppercase}
 @media (max-width:1100px){.band .big{font-size:54px}}
 @media (max-width:760px){.band .wrap{grid-template-columns:1fr}.band .cell{min-height:120px}.band .cell+.cell{border-left:0;border-top:1px solid var(--line-ink)}.band .big{font-size:48px}}
 
