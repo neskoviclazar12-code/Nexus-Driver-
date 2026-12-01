@@ -296,11 +296,12 @@ footer .copy a{color:var(--text-2);text-decoration:none;margin-left:22px}footer 
 .rbar>*{position:relative;z-index:1}
 .rbar .txt{font:600 38px/1 var(--f-body);letter-spacing:-.015em;white-space:nowrap}
 .rbar .txt .it-w{font-size:1.02em}
+.rbar .short{display:none}
 .rbar .txt .amt{font:500 52px/1 var(--f-serif);font-style:italic;color:var(--sky)}
 .rbar .go{width:54px;height:54px;border-radius:50%;border:2px solid var(--white);display:flex;align-items:center;justify-content:center;flex:none}
 .rbar:hover .go{background:var(--sky);color:var(--navy);border-color:var(--sky)}
 @media (max-width:900px){.rbar .txt{font-size:24px}.rbar .txt .amt{font-size:32px}.rbar .go{width:40px;height:40px}}
-@media (max-width:520px){.rbar .long{display:none}.rbar .txt{font-size:19px}.rbar .txt .amt{font-size:26px}.rbar{gap:16px}}
+@media (max-width:520px){.rbar .long{display:none}.rbar .short{display:inline}.rbar .txt{font-size:19px}.rbar .txt .amt{font-size:26px}.rbar{gap:16px}}
 
 /* ---------- Refer drawer ---------- */
 .scrim{position:fixed;inset:0;background:transparent;z-index:60;opacity:0;pointer-events:none;transition:opacity .2s}
